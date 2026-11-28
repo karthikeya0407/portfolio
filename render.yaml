@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: karthikeya-portfolio
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        value: karthikeya04.11.05@gmail.com
+      - key: SMTP_PASS
+        sync: false
+      - key: NOTIFY_TO
+        value: karthikeya04.11.05@gmail.com
