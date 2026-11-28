@@ -3,10 +3,12 @@
 Run:  cd backend && pip install -r requirements.txt && uvicorn main:app --reload
 Open: http://localhost:8000   (serves the website AND the API)
 """
+import json
 import os
 import smtplib
 import sqlite3
 import time
+import urllib.request
 from collections import defaultdict, deque
 from contextlib import closing
 from email.message import EmailMessage
@@ -123,10 +125,36 @@ def rate_limit(request: Request, limit=5, window=600):
     return ip
 
 
+def send_via_resend(m: ContactIn, to: str) -> bool:
+    """Send the alert over HTTPS (works on hosts that block SMTP ports, e.g. Render free)."""
+    key = os.getenv("RESEND_API_KEY")
+    if not key:
+        return False
+    payload = {
+        "from": os.getenv("RESEND_FROM", "Portfolio <onboarding@resend.dev>"),
+        "to": [to],
+        "reply_to": m.email,
+        "subject": f"Portfolio message from {m.first_name} {m.last_name}".strip(),
+        "text": f"From: {m.first_name} {m.last_name} <{m.email}>\n\n{m.message}",
+    }
+    req = urllib.request.Request(
+        "https://api.resend.com/emails", data=json.dumps(payload).encode(),
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            print("resend email sent:", r.status)
+    except Exception as e:
+        print("email notification failed (resend):", getattr(e, "read", lambda: b"")() or e)
+    return True
+
+
 def send_mail(m: ContactIn):
+    to = os.getenv("NOTIFY_TO") or os.getenv("SMTP_USER")
+    if to and send_via_resend(m, to):
+        return
     host, user, pw = os.getenv("SMTP_HOST"), os.getenv("SMTP_USER"), os.getenv("SMTP_PASS")
-    to = os.getenv("NOTIFY_TO", user)
     if not (host and user and pw and to):
+        print("email alerts are not configured (set RESEND_API_KEY or the SMTP_* settings)")
         return  # email is optional; message is already saved in the database
     msg = EmailMessage()
     msg["Subject"] = f"Portfolio message from {m.first_name} {m.last_name}".strip()
@@ -138,7 +166,7 @@ def send_mail(m: ContactIn):
             s.login(user, pw)
             s.send_message(msg)
     except Exception as e:  # never fail the request because email failed
-        print("email notification failed:", e)
+        print("email notification failed (smtp):", e)
 
 
 @app.post("/api/contact", status_code=201)
@@ -189,6 +217,11 @@ def resume():
     if not f.exists():
         raise HTTPException(404, "Resume not found")
     return FileResponse(f, filename="Karthikeya_Sharma_Resume.docx")
+
+
+@app.get("/admin", include_in_schema=False)
+def admin_page():
+    return FileResponse(SITE / "admin.html")
 
 
 # ---------------- serve the website (must be last) ----------------
