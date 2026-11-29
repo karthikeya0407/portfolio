@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin | Messages</title>
+<style>
+:root { --bg:#050505; --card:#101010; --line:#2a2a2a; --txt:#f2f2f2; --mut:#9a9a9a; }
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', 'Segoe UI', Arial, sans-serif; }
+body { background: radial-gradient(ellipse at 80% 0%, #262626, transparent 60%), var(--bg); color: var(--txt); min-height: 100vh; padding: 28px 5%; }
+h1 { font-size: 28px; } h1 span { color: var(--mut); font-weight: 400; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+.btn { background: #fff; color: #000; border: 0; padding: 10px 20px; border-radius: 30px; font-weight: 600; cursor: pointer; font-size: 14px; transition: .2s; }
+.btn:hover { box-shadow: 0 0 18px rgba(255,255,255,.5); transform: translateY(-2px); }
+.btn.ghost { background: transparent; color: #fff; border: 1px solid #fff; }
+.btn.danger { background: transparent; color: #ff8c8c; border: 1px solid #ff8c8c; padding: 6px 14px; font-size: 13px; }
+.btn.danger:hover { background: #ff8c8c; color: #000; box-shadow: none; }
+.login { max-width: 380px; margin: 14vh auto 0; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 32px; text-align: center; }
+.login h1 { margin-bottom: 8px; } .login p { color: var(--mut); margin-bottom: 20px; font-size: 14px; }
+input { width: 100%; background: #000; border: 1px solid #555; color: #fff; padding: 12px 14px; border-radius: 10px; font-size: 15px; margin-bottom: 14px; outline: none; }
+input:focus { border-color: #fff; }
+.err { color: #ff8c8c; font-size: 14px; min-height: 20px; margin-top: 10px; }
+.stats { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 20px; }
+.stat b { font-size: 24px; display: block; } .stat span { color: var(--mut); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.tools { display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+.tools input { max-width: 340px; margin: 0; }
+.list { display: grid; gap: 14px; }
+.msg { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; transition: .25s; }
+.msg:hover { border-color: #fff; box-shadow: 0 0 22px rgba(255,255,255,.12); }
+.msg .head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; margin-bottom: 10px; }
+.msg .name { font-size: 18px; font-weight: 600; }
+.msg .meta { color: var(--mut); font-size: 13px; }
+.msg a { color: #fff; }
+.msg p { line-height: 1.7; white-space: pre-wrap; word-break: break-word; color: #dcdcdc; }
+.msg .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; gap: 10px; flex-wrap: wrap; }
+.empty { text-align: center; color: var(--mut); padding: 60px 0; }
+.hide { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="login" id="login">
+    <h1>Admin <span>login</span></h1>
+    <p>Enter your admin password to see messages.</p>
+    <form id="login-form">
+        <input type="password" id="token" placeholder="Admin password" autocomplete="current-password" required>
+        <button class="btn" style="width:100%" type="submit">Sign in</button>
+    </form>
+    <div class="err" id="login-err"></div>
+</div>
+
+<div id="app" class="hide">
+    <div class="top">
+        <h1>Contact <span>messages</span></h1>
+        <div>
+            <button class="btn ghost" id="refresh">Refresh</button>
+            <button class="btn ghost" id="export">Export CSV</button>
+            <button class="btn" id="logout">Log out</button>
+        </div>
+    </div>
+    <div class="stats">
+        <div class="stat"><b id="s-total">0</b><span>Total messages</span></div>
+        <div class="stat"><b id="s-today">0</b><span>Today</span></div>
+    </div>
+    <div class="tools"><input id="search" placeholder="Search name, email or message..."></div>
+    <div class="err" id="app-err"></div>
+    <div class="list" id="list"></div>
+</div>
+
+<script>
+const API = location.protocol === 'file:' ? 'http://localhost:8000' : '';
+const $ = id => document.getElementById(id);
+let token = sessionStorage.getItem('admin_token') || '', all = [];
+
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function fmt(d) { const x = new Date(d.replace(' ', 'T') + 'Z'); return isNaN(x) ? d : x.toLocaleString(); }
+
+async function load() {
+    $('app-err').textContent = 'Loading... (the first request can take up to a minute if the site was asleep)';
+    try {
+        const r = await fetch(API + '/api/messages?limit=500', { headers: { 'X-Admin-Token': token } });
+        if (r.status === 401) { logout('Wrong password.'); return false; }
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        all = await r.json(); $('app-err').textContent = ''; render(); return true;
+    } catch (e) { $('app-err').textContent = 'Could not load messages: ' + e.message; return false; }
+}
+
+function render() {
+    const q = $('search').value.trim().toLowerCase();
+    const rows = all.filter(m => !q || (m.first_name + ' ' + m.last_name + ' ' + m.email + ' ' + m.message).toLowerCase().includes(q));
+    const today = new Date().toDateString();
+    $('s-total').textContent = all.length;
+    $('s-today').textContent = all.filter(m => new Date(m.created_at.replace(' ', 'T') + 'Z').toDateString() === today).length;
+    $('list').innerHTML = rows.length ? rows.map(m => `
+        <div class="msg">
+            <div class="head">
+                <div class="name">${esc(m.first_name)} ${esc(m.last_name || '')}</div>
+                <div class="meta">${esc(fmt(m.created_at))}</div>
+            </div>
+            <div class="meta"><a href="mailto:${esc(m.email)}">${esc(m.email)}</a></div>
+            <p style="margin-top:10px">${esc(m.message)}</p>
+            <div class="foot">
+                <span class="meta">IP: ${esc(m.ip || '-')}</span>
+                <span>
+                    <a class="btn ghost" style="padding:6px 14px;font-size:13px;text-decoration:none" href="mailto:${esc(m.email)}?subject=Re: your message">Reply</a>
+                    <button class="btn danger" data-id="${m.id}">Delete</button>
+                </span>
+            </div>
+        </div>`).join('') : '<div class="empty">No messages yet.</div>';
+}
+
+function logout(msg) {
+    sessionStorage.removeItem('admin_token'); token = '';
+    $('app').classList.add('hide'); $('login').classList.remove('hide');
+    $('login-err').textContent = msg || '';
+}
+
+$('login-form').addEventListener('submit', async e => {
+    e.preventDefault(); token = $('token').value.trim(); $('login-err').textContent = 'Checking...';
+    $('login').classList.add('hide'); $('app').classList.remove('hide');
+    const ok = await load();
+    if (ok) { sessionStorage.setItem('admin_token', token); $('token').value = ''; }
+});
+$('logout').onclick = () => logout();
+$('refresh').onclick = load;
+$('search').oninput = render;
+$('list').addEventListener('click', async e => {
+    const id = e.target.dataset.id; if (!id) return;
+    if (!confirm('Delete this message permanently?')) return;
+    const r = await fetch(API + '/api/messages/' + id, { method: 'DELETE', headers: { 'X-Admin-Token': token } });
+    if (r.ok) { all = all.filter(m => String(m.id) !== id); render(); } else $('app-err').textContent = 'Delete failed (HTTP ' + r.status + ')';
+});
+$('export').onclick = () => {
+    const q = s => '"' + String(s ?? '').replace(/"/g, '""') + '"';
+    const csv = ['id,first_name,last_name,email,message,created_at', ...all.map(m => [m.id, m.first_name, m.last_name, m.email, m.message, m.created_at].map(q).join(','))].join('\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'messages.csv'; a.click();
+};
+
+if (token) { $('login').classList.add('hide'); $('app').classList.remove('hide'); load(); }
+</script>
+</body>
+</html>
