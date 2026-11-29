@@ -139,7 +139,8 @@ def send_via_resend(m: ContactIn, to: str) -> bool:
     }
     req = urllib.request.Request(
         "https://api.resend.com/emails", data=json.dumps(payload).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"}, method="POST")
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                 "Accept": "application/json", "User-Agent": "portfolio-backend/1.0"}, method="POST")
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             print("resend email sent:", r.status)
