@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://karthikeya-portfolio-lpqt.onrender.com/sitemap.xml
