@@ -440,3 +440,17 @@ body { background:
 
 .btn-outline { background: transparent !important; color: #fff !important; border: 2px solid #fff; margin-left: 14px; box-shadow: none !important; }
 .btn-outline:hover { background: #fff !important; color: #000 !important; box-shadow: 0 0 25px rgba(255,255,255,.6) !important; }
+
+/* About photo layout */
+.about-wrap { max-width: 1150px; display: grid; grid-template-columns: 360px 1fr; gap: 50px; align-items: center; }
+.about-text { min-width: 0; }
+.about-text .code-win { margin: 0 0 28px; max-width: none; }
+.about-wrap .about-text > p { text-align: left; }
+.photo-card { margin: 0; padding: 0 !important; border-radius: 22px; position: relative; }
+.photo-card img { display: block; width: 100%; height: auto; border-radius: 20px; filter: grayscale(1) contrast(1.05); transition: filter .5s; }
+.photo-card:hover img { filter: grayscale(0) contrast(1); }
+.photo-card figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 20px 18px; border-radius: 0 0 20px 20px; font-weight: 600; font-size: 18px; background: linear-gradient(transparent, rgba(0,0,0,.9)); }
+.photo-card figcaption span { display: block; font-weight: 400; font-size: 13px; color: #cfcfcf; margin-top: 2px; }
+.photo-card.tilt > * { transform: none; }
+@media (max-width: 900px) { .about-wrap { grid-template-columns: 1fr; gap: 30px; } .photo-card { max-width: 320px; margin: 0 auto; } }
+.about-text > p { margin: 0 0 28px; font-size: 17px; line-height: 1.8; }
