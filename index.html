@@ -2,215 +2,452 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>K. Karthikeya Sharma | AI Application Engineer</title>
     <meta name="description" content="Karthikeya Sharma - AI Application Engineer from Hyderabad, India. Portfolio of RAG systems, agentic AI workflows, LLM applications and full-stack projects built with Python, FastAPI and LangChain.">
     <meta name="keywords" content="Karthikeya Sharma, Karthikeya portfolio, K. Karthikeya Sharma, AI Application Engineer, RAG, Agentic AI, LLM, FastAPI, Hyderabad">
     <meta name="author" content="K. Karthikeya Sharma">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://karthikeya-portfolio-lpqt.onrender.com/">
+    <meta name="theme-color" content="#0a0f0d">
     <meta property="og:type" content="website">
     <meta property="og:title" content="K. Karthikeya Sharma | AI Application Engineer">
     <meta property="og:description" content="Portfolio of Karthikeya Sharma: RAG systems, agentic AI workflows and LLM applications.">
-    <meta property="og:url" content="https://karthikeya-portfolio-lpqt.onrender.com/">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="K. Karthikeya Sharma | AI Application Engineer">
     <meta name="twitter:description" content="Portfolio of Karthikeya Sharma: RAG systems, agentic AI workflows and LLM applications.">
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Person","name":"Karthikeya Sharma","alternateName":["K. Karthikeya Sharma","Karthikeya Portfolio"],"jobTitle":"AI Application Engineer","url":"https://karthikeya-portfolio-lpqt.onrender.com/","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"alumniOf":"Sri Indu College of Engineering and Technology","sameAs":["https://github.com/karthikeya0407","https://linkedin.com/in/kousika-karthikeya/"]}
+    {"@context":"https://schema.org","@type":"Person","name":"Karthikeya Sharma","alternateName":["K. Karthikeya Sharma","Karthikeya Portfolio"],"jobTitle":"AI Application Engineer","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"alumniOf":"Sri Indu College of Engineering and Technology","sameAs":["https://github.com/karthikeya0407","https://linkedin.com/in/kousika-karthikeya/"]}
     </script>
+    <link rel="preload" href="vendor/fonts/roboto-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="vendor/boxicons/css/boxicons.min.css">
     <link rel="stylesheet" href="stylesheet.css">
-    <link href='vendor/boxicons/css/boxicons.min.css' rel='stylesheet'>
-    <script src="vendor/typed.umd.js"></script>
-    <script src="vendor/three.min.js"></script>
 </head>
 <body>
-    <div class="loader" id="loader"><div class="boot"><pre id="boot-text"></pre><div class="boot-bar"><span id="boot-fill"></span></div></div></div>
-    <div class="vibe" aria-hidden="true"><div class="rays"></div><div class="grid"></div><div class="floor"></div></div>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="cursor-ring" aria-hidden="true"></div>
-    <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
-    <canvas id="bg3d" aria-hidden="true"></canvas>
-    <div class="cursor-glow" aria-hidden="true"></div>
-    <div class="scroll-progress" id="progress"></div>
-    <header class="header">
-        <a href="#home" class="logo">Portfolio</a>
-        <i class='bx bx-menu' id="menu-icon"></i>
-        <nav class="navbar">
-            <a href="#home" style="--i:1" class="active">Home</a>
-            <a href="#about" style="--i:2">About</a>
-            <a href="#skills" style="--i:3">Skills</a>
-            <a href="#portfolio" style="--i:4">Portfolio</a>
-            <a href="#contact" style="--i:5">Contact</a>
+    <div class="progress" id="progress"></div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="header" id="header">
+        <a href="#home" class="brand" aria-label="Back to top">K<span>.</span>S</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><i class='bx bx-menu'></i></button>
+        <nav class="nav" id="nav" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#journey">Journey</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+            <a href="Karthikeya_Sharma_Resume.docx" class="nav-cta" id="resume-nav" download>Resume</a>
         </nav>
     </header>
 
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Karthikeya Sharma</h1>
-            <h3>And I'm an <span class="text"></span></h3>
-            <p>AI Application Engineer skilled in Python, Machine Learning, Full-Stack Development and LLM-driven products.
-                <br>I turn complex problems into practical, scalable AI applications.</p>
-            <div class="home-sci">
-                <a href="https://github.com/karthikeya0407" target="_blank" rel="noopener" style="--i:7" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                <a href="https://linkedin.com/in/kousika-karthikeya/" target="_blank" rel="noopener" style="--i:8" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                <a href="mailto:karthikeya04.11.05@gmail.com" style="--i:9" aria-label="Email"><i class='bx bx-envelope'></i></a>
-                <a href="tel:+918977937330" style="--i:10" aria-label="Phone"><i class='bx bx-phone'></i></a>
-            </div>
-            <a href="#about" class="btn-box magnetic">More About Me</a>
-            <a href="/api/resume" id="resume-btn" class="btn-box btn-outline magnetic" download>Download Resume</a>
-            <div class="stats">
-                <div><b data-count="2">0</b><span>Major Projects</span></div>
-                <div><b data-count="2">0</b><span>Mini Projects</span></div>
-                <div><b data-count="6">0</b><span>Skill Areas</span></div>
-                <div><b data-count="2027">0</b><span>B.Tech AI &amp; ML</span></div>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+        <div class="hero-art" id="lamp" aria-hidden="true">
+            <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#000000"/><stop offset=".6" stop-color="#050505"/><stop offset="1" stop-color="#000000"/>
+                    </linearGradient>
+                    <radialGradient id="wallHalo" gradientUnits="userSpaceOnUse" cx="930" cy="330" r="620">
+                        <stop offset="0" stop-color="#ffd58a" stop-opacity=".26"/><stop offset=".45" stop-color="#e7a85a" stop-opacity=".08"/><stop offset="1" stop-color="#e7a85a" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="vignette" cx=".5" cy=".5" r=".75">
+                        <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/>
+                    </radialGradient>
+                    <linearGradient id="woodTop" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#c78b4b"/><stop offset=".6" stop-color="#a5693a"/><stop offset="1" stop-color="#7d4b25"/>
+                    </linearGradient>
+                    <radialGradient id="woodGlow" gradientUnits="userSpaceOnUse" cx="1050" cy="812" r="560">
+                        <stop offset="0" stop-color="#ffd890" stop-opacity=".75"/><stop offset=".5" stop-color="#f0b060" stop-opacity=".28"/><stop offset="1" stop-color="#e09a4a" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="woodEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d12"/><stop offset=".25" stop-color="#14100c"/><stop offset="1" stop-color="#0a0807"/></linearGradient>
+                    <linearGradient id="potG" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0" stop-color="#cbc5a6"/><stop offset=".3" stop-color="#f7f3de"/><stop offset=".7" stop-color="#e3ddc2"/><stop offset="1" stop-color="#b7b093"/>
+                    </linearGradient>
+                    <linearGradient id="potLit" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffb85c" stop-opacity=".45"/><stop offset="1" stop-color="#ffb85c" stop-opacity="0"/></linearGradient>
+                    <radialGradient id="inner" cx=".5" cy=".5" r=".55">
+                        <stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#fff0b0"/><stop offset=".78" stop-color="#f4bd4e"/><stop offset="1" stop-color="#c58a2a"/>
+                    </radialGradient>
+                    <linearGradient id="domeG" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#2d2d32"/><stop offset=".4" stop-color="#121214"/><stop offset="1" stop-color="#050506"/>
+                    </linearGradient>
+                    <radialGradient id="glowO" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset=".4" stop-color="#ffc766" stop-opacity=".45"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+                    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a3320"/><stop offset=".5" stop-color="#d98a55"/><stop offset="1" stop-color="#7d3e22"/></linearGradient>
+                    <clipPath id="tableClip"><rect x="-60" y="754" width="1560" height="100"/></clipPath>
+                    <filter id="b6"><feGaussianBlur stdDeviation="6"/></filter>
+                    <filter id="b14" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+                    <filter id="b40" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="40"/></filter>
+                    <filter id="woodgrain" x="0" y="0" width="100%" height="100%">
+                        <feTurbulence type="fractalNoise" baseFrequency=".0016 .16" numOctaves="3" seed="5"/>
+                        <feColorMatrix type="matrix" values="0 0 0 0 .25  0 0 0 0 .13  0 0 0 0 .05  0 0 0 1.6 -.55"/>
+                    </filter>
+                </defs>
+
+                <!-- wall -->
+                <rect x="-60" y="0" width="1560" height="900" fill="url(#wallG)"/>
+                <rect class="lit" x="-60" y="0" width="1560" height="900" fill="url(#wallHalo)"/>
+
+                <!-- table -->
+                <g class="table">
+                    <rect x="-60" y="754" width="1560" height="96" fill="url(#woodTop)"/>
+                    <g clip-path="url(#tableClip)">
+                        <rect x="-60" y="754" width="1560" height="96" filter="url(#woodgrain)" opacity=".7" style="mix-blend-mode:multiply"/>
+                        <rect class="lit" x="-60" y="754" width="1560" height="96" fill="url(#woodGlow)"/>
+                    </g>
+                    <rect x="-60" y="750" width="1560" height="5" fill="#e0a868" opacity=".55"/>
+                    <rect x="-60" y="850" width="1560" height="60" fill="url(#woodEdge)"/>
+                    <rect x="-60" y="848" width="1560" height="3" fill="#3a2a1a"/>
+                </g>
+
+                <!-- soft contact shadows -->
+                <ellipse cx="330" cy="816" rx="300" ry="12" fill="#1a0f06" opacity=".55" filter="url(#b6)"/>
+                <ellipse cx="743" cy="776" rx="70" ry="9" fill="#1a0f06" opacity=".6" filter="url(#b6)"/>
+
+                <!-- stack of papers and a phone -->
+                <g class="papers">
+                    <rect x="62.5" y="803.8" width="521.3" height="8.2" rx="1.2" fill="#d9cfba"/>
+                        <rect x="62.5" y="810.6" width="521.3" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="70.3" y="795.6" width="497.4" height="8.2" rx="1.2" fill="#c9bfa8"/>
+                        <rect x="70.3" y="802.4" width="497.4" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="78.4" y="787.4" width="498.6" height="8.2" rx="1.2" fill="#e8e0cf"/>
+                        <rect x="78.4" y="794.2" width="498.6" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="78.4" y="789.4" width="498.6" height="3.4" fill="#a04a3a" opacity=".9"/>
+                        <rect x="70.1" y="779.2" width="515.8" height="8.2" rx="1.2" fill="#b8a98c"/>
+                        <rect x="70.1" y="786.0" width="515.8" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="73.4" y="771.0" width="503.4" height="8.2" rx="1.2" fill="#cdbfa2"/>
+                        <rect x="73.4" y="777.8" width="503.4" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="63.8" y="762.8" width="511.8" height="8.2" rx="1.2" fill="#e2d8c2"/>
+                        <rect x="63.8" y="769.6" width="511.8" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="63.8" y="764.8" width="511.8" height="3.4" fill="#3d5a7a" opacity=".9"/>
+                        <rect x="68.2" y="754.6" width="510.0" height="8.2" rx="1.2" fill="#a99b7e"/>
+                        <rect x="68.2" y="761.4" width="510.0" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="73.0" y="746.4" width="504.6" height="8.2" rx="1.2" fill="#d3c8b0"/>
+                        <rect x="73.0" y="753.2" width="504.6" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="73.0" y="738.2" width="505.8" height="8.2" rx="1.2" fill="#d9cfba"/>
+                        <rect x="73.0" y="745.0" width="505.8" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="73.0" y="740.2" width="505.8" height="3.4" fill="#c9a13a" opacity=".9"/>
+                        <rect x="62.8" y="730.0" width="496.6" height="8.2" rx="1.2" fill="#c9bfa8"/>
+                        <rect x="62.8" y="736.8" width="496.6" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="64.9" y="721.8" width="512.9" height="8.2" rx="1.2" fill="#e8e0cf"/>
+                        <rect x="64.9" y="728.6" width="512.9" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="72.3" y="713.6" width="499.3" height="8.2" rx="1.2" fill="#b8a98c"/>
+                        <rect x="72.3" y="720.4" width="499.3" height="1.4" fill="rgba(60,45,25,.35)"/>
+                        <rect x="72.3" y="715.6" width="499.3" height="3.4" fill="#6a8a5a" opacity=".9"/>
+                        <rect x="67.6" y="705.4" width="520.1" height="8.2" rx="1.2" fill="#cdbfa2"/>
+                        <rect x="67.6" y="712.2" width="520.1" height="1.4" fill="rgba(60,45,25,.35)"/>
+                    <path d="M74 705.4 L594 705.4 L580 694.4 L96 694.4 Z" fill="#efe7d4"/>
+                    <path d="M96 694.4 L580 694.4" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+                    <rect x="232" y="681.4" width="196" height="13" rx="3" fill="#111114"/>
+                    <rect x="236" y="682.4" width="188" height="3" rx="1.5" fill="rgba(255,255,255,.18)"/>
+                </g>
+
+                <!-- plant in a tall white pot -->
+                <g class="plant">
+                    <path d="M747.3 616 Q712.8 561.0 659.4 540.6" stroke="#a1da6c" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M732.9 616 Q730.3 501.1 722.4 458.5" stroke="#4f9a2f" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M729.2 616 Q729.8 535.7 690.7 505.9" stroke="#66b33a" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M758.9 616 Q791.4 551.9 807.4 528.0" stroke="#8ad25a" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M744.3 616 Q745.4 504.3 720.8 462.8" stroke="#4f9a2f" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M731.0 616 Q716.1 558.0 633.3 536.5" stroke="#66b33a" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M742.5 616 Q731.3 545.3 755.8 519.1" stroke="#3b8227" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M752.0 616 Q760.4 582.9 814.0 570.6" stroke="#4f9a2f" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M739.4 616 Q738.2 531.2 757.9 499.8" stroke="#8ad25a" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M741.4 616 Q726.8 546.3 718.4 520.4" stroke="#3b8227" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M732.1 616 Q714.4 536.2 655.9 506.5" stroke="#4f9a2f" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M750.9 616 Q735.5 528.8 748.3 496.4" stroke="#8ad25a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M748.4 616 Q777.6 600.1 807.9 594.2" stroke="#7cc44a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M734.9 616 Q751.0 536.4 822.7 506.9" stroke="#a1da6c" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M728.2 616 Q723.6 558.7 713.3 537.4" stroke="#3b8227" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M750.7 616 Q748.6 591.6 811.5 582.6" stroke="#3b8227" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M757.0 616 Q744.5 520.6 759.1 485.2" stroke="#3b8227" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M742.5 616 Q793.5 552.0 830.6 528.2" stroke="#a1da6c" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M740.4 616 Q704.2 565.4 690.1 546.6" stroke="#a1da6c" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M758.5 616 Q749.0 520.7 699.8 485.3" stroke="#4f9a2f" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M743.8 616 Q723.1 532.3 657.9 501.1" stroke="#66b33a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M731.9 616 Q753.1 583.2 805.6 571.0" stroke="#3b8227" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M736.9 616 Q750.1 513.7 767.1 475.7" stroke="#66b33a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M748.9 616 Q787.3 581.9 787.9 569.2" stroke="#7cc44a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M754.3 616 Q770.0 528.4 784.3 495.9" stroke="#5aa634" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M756.0 616 Q722.7 508.0 718.7 467.8" stroke="#3b8227" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M741.3 616 Q703.4 594.3 690.8 586.3" stroke="#5aa634" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M757.1 616 Q733.8 562.0 709.9 541.9" stroke="#8ad25a" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M739.1 616 Q728.8 580.9 683.2 567.9" stroke="#8ad25a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M751.8 616 Q794.2 530.0 823.7 498.1" stroke="#3b8227" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M751.4 616 Q732.0 563.6 744.6 544.2" stroke="#7cc44a" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M750.9 616 Q773.6 587.6 845.7 577.0" stroke="#7cc44a" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M753.2 616 Q800.0 526.5 834.8 493.2" stroke="#8ad25a" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M743.3 616 Q721.2 576.3 653.1 561.5" stroke="#7cc44a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M744.9 616 Q742.6 547.5 798.5 522.1" stroke="#66b33a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M758.8 616 Q725.5 553.8 724.9 530.6" stroke="#5aa634" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M751.3 616 Q707.8 575.1 644.0 559.9" stroke="#5aa634" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M743.6 616 Q752.2 546.1 781.5 520.2" stroke="#4f9a2f" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M740.9 616 Q711.9 580.6 699.1 567.4" stroke="#5aa634" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                        <path d="M739.8 616 Q720.8 516.3 713.4 479.3" stroke="#5aa634" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M728.2 616 Q747.3 577.2 823.2 562.7" stroke="#5aa634" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M741.4 616 Q756.9 557.0 764.1 535.1" stroke="#66b33a" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+                        <path d="M736.8 616 Q728.5 532.9 731.2 502.0" stroke="#66b33a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M739.5 616 Q705.1 558.2 697.5 536.8" stroke="#4f9a2f" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <path d="M739.0 616 Q754.4 524.7 746.4 490.8" stroke="#66b33a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                        <path d="M737.7 616 Q760.4 565.8 778.1 547.2" stroke="#7cc44a" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <polygon points="688,612 798,612 790,772 696,772" fill="url(#potG)"/>
+                    <polygon class="lit" points="688,612 798,612 790,772 696,772" fill="url(#potLit)"/>
+                    <ellipse cx="743" cy="612" rx="55" ry="8" fill="#b9b293"/>
+                    <ellipse cx="743" cy="613" rx="49" ry="5.5" fill="#2a2016"/>
+                    <polygon points="706,626 716,626 713,768 704,768" fill="rgba(255,255,255,.25)"/>
+                </g>
+
+                <!-- lamp: three legs, cable, dome shade -->
+                <g class="lamp">
+                    <!-- rear leg -->
+                    <line x1="1100" y1="318" x2="1192" y2="744" stroke="#2a2a30" stroke-width="7" stroke-linecap="round"/>
+                    <!-- front-left leg -->
+                    <line x1="1100" y1="318" x2="1015" y2="784" stroke="#33333a" stroke-width="11" stroke-linecap="round"/>
+                    <line x1="1051" y1="520" x2="1015" y2="784" stroke="url(#copper)" stroke-width="10" stroke-linecap="round"/>
+                    <line x1="1019" y1="762" x2="1015" y2="786" stroke="#0a0a0c" stroke-width="12" stroke-linecap="round"/>
+                    <!-- front-right leg -->
+                    <line x1="1100" y1="318" x2="1322" y2="772" stroke="#33333a" stroke-width="11" stroke-linecap="round"/>
+                    <line x1="1205" y1="533" x2="1322" y2="772" stroke="url(#copper)" stroke-width="10" stroke-linecap="round"/>
+                    <line x1="1316" y1="760" x2="1322" y2="774" stroke="#0a0a0c" stroke-width="12" stroke-linecap="round"/>
+                    <!-- feet shadows -->
+                    <ellipse cx="1016" cy="788" rx="22" ry="5" fill="#120a05" opacity=".7"/>
+                    <ellipse cx="1323" cy="776" rx="22" ry="5" fill="#120a05" opacity=".7"/>
+                    <!-- cable -->
+                    <path d="M1092 214 C1086 310 1246 330 1232 520 C1222 640 1236 720 1240 792" stroke="#2c2c32" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M1094 216 C1090 310 1250 332 1236 520" stroke="rgba(255,255,255,.12)" stroke-width="1.2" fill="none"/>
+                    <!-- shade -->
+                    <g transform="translate(950 330) rotate(40)">
+                        <path d="M-132 0 C-138 -142 -72 -218 0 -218 C72 -218 138 -142 132 0 Z" fill="url(#domeG)"/>
+                        <path d="M-124 -8 C-128 -132 -70 -206 -6 -208" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="3.5" stroke-linecap="round"/>
+                        <ellipse cx="0" cy="0" rx="132" ry="54" fill="#1b1b1e"/>
+                        <ellipse cx="0" cy="0" rx="124" ry="48" fill="#46464a"/>
+                        <ellipse class="lit" cx="0" cy="0" rx="124" ry="48" fill="url(#inner)"/>
+                        <ellipse cx="0" cy="0" rx="132" ry="54" fill="none" stroke="#0a0a0c" stroke-width="3"/>
+                    </g>
+                    <circle cx="1100" cy="318" r="9" fill="#0b0b0d"/>
+                </g>
+
+                <!-- glow from the bulb -->
+                <ellipse class="lit" cx="935" cy="345" rx="250" ry="190" fill="url(#glowO)" filter="url(#b40)" opacity=".7"/>
+                <ellipse class="lit" cx="925" cy="350" rx="90" ry="60" fill="#ffe9ae" opacity=".16" filter="url(#b14)"/>
+
+                <rect x="-60" y="0" width="1560" height="900" fill="url(#vignette)"/>
+                <rect class="lamp-hit" x="860" y="110" width="500" height="700" fill="transparent"/>
+            </svg>
+        </div>
+        <div class="hero-inner">
+            <p class="eyebrow">Hello, I'm</p>
+            <h1 class="hero-name" id="hero-name" aria-label="Karthikeya Sharma">Karthikeya<br>Sharma</h1>
+            <p class="hero-role"><span id="role"></span><i class="caret"></i></p>
+            <p class="hero-lead">I turn complex problems into practical, scalable AI applications using LLMs, RAG, agentic workflows and full-stack engineering.</p>
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-mint">View my work <i class='bx bx-right-arrow-alt'></i></a>
+                <a href="Karthikeya_Sharma_Resume.docx" class="btn btn-ghost" id="resume-btn" download><i class='bx bx-download'></i> Download Resume</a>
             </div>
         </div>
-        <div class="model-switch" id="model-switch">
-            <button data-m="brain" class="on">AI Brain</button><button data-m="robot">Robot</button><button data-m="helix">DNA</button><button data-m="cube">Cube</button>
-        </div>
+
+        <ul class="socials" aria-label="Social links">
+            <li><a href="https://github.com/karthikeya0407" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a></li>
+            <li><a href="https://linkedin.com/in/kousika-karthikeya/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a></li>
+            <li><a href="mailto:karthikeya04.11.05@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a></li>
+            <li><a href="tel:+918977937330" aria-label="Phone"><i class='bx bx-phone'></i></a></li>
+        </ul>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span>Scroll</span><i class='bx bx-chevron-down'></i></a>
     </section>
 
-    <div class="ticker" aria-hidden="true"><div class="ticker-track">
-        <span>Python</span><span>FastAPI</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Agentic AI</span><span>PostgreSQL</span><span>pgvector</span><span>Docker</span><span>Hugging Face</span><span>OpenTelemetry</span><span>Redis</span><span>Kubernetes</span><span>React.js</span><span>Next.js</span><span>Python</span><span>FastAPI</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Agentic AI</span><span>PostgreSQL</span><span>pgvector</span><span>Docker</span><span>Hugging Face</span><span>OpenTelemetry</span><span>Redis</span><span>Kubernetes</span><span>React.js</span><span>Next.js</span>
-    </div></div>
-
-        <section class="section" id="about">
-        <h2 class="heading reveal">About <span>Me</span></h2>
-        <div class="about-wrap">
-            <figure class="photo-card tilt reveal">
-                <img src="photo.jpg" alt="K. Karthikeya Sharma, AI Application Engineer" width="800" height="1069" loading="lazy">
-                <figcaption>K. Karthikeya Sharma<span>AI Application Engineer</span></figcaption>
+    <!-- ============ ABOUT ============ -->
+    <section class="section light" id="about">
+        <div class="wrap about-grid">
+            <figure class="about-photo reveal">
+                <div class="photo-frame">
+                    <img src="photo.jpg" alt="K. Karthikeya Sharma, AI Application Engineer" width="800" height="1069" loading="lazy">
+                    <div class="photo-badge"><i class='bx bxs-graduation'></i><div><b>B.Tech AI &amp; ML</b><span>Class of 2027</span></div></div>
+                </div>
+                <figcaption><i class='bx bx-map'></i> Hyderabad, India</figcaption>
             </figure>
-            <div class="about-text">
-            <div class="code-win tilt reveal">
-                <div class="code-bar"><i></i><i></i><i></i><span>karthikeya.py</span></div>
-<pre><code><span class="k">class</span> <span class="f">Engineer</span>:
-    name    = <span class="s">"K. Karthikeya Sharma"</span>
-    role    = <span class="s">"AI Application Engineer"</span>
-    base    = <span class="s">"Hyderabad, India"</span>
-    focus   = [<span class="s">"LLMs"</span>, <span class="s">"RAG"</span>, <span class="s">"Agentic AI"</span>, <span class="s">"Full-Stack"</span>]
-    studying = <span class="s">"B.Tech AI &amp; ML (2023-2027)"</span>
 
-    <span class="k">def</span> <span class="f">mission</span>(self):
-        <span class="k">return</span> <span class="s">"Turn complex problems into practical AI products"</span></code></pre>
-            </div>
-            <p>AI Application Engineer with strong expertise in Python, Machine Learning, Full-Stack Development, and AI-driven application development. Skilled in designing and building intelligent, scalable solutions using LLMs, computer vision, NLP, and data-driven systems. Passionate about transforming complex problems into practical AI products with clean, efficient, and user-focused solutions.</p>
-            <div class="edu-card tilt reveal">
-                <i class='bx bxs-graduation'></i>
-                <div>
-                    <h3>B.Tech, Artificial Intelligence &amp; Machine Learning</h3>
-                    <p>Sri Indu College of Engineering and Technology, Hyderabad, India</p>
-                    <span>Aug 2023 – May 2027</span>
+            <div class="about-copy">
+                <p class="eyebrow dark reveal">01 &middot; About me</p>
+                <h2 class="title reveal">I build AI that <em>ships</em>.</h2>
+                <p class="reveal">AI Application Engineer with strong expertise in Python, Machine Learning, Full-Stack Development, and AI-driven application development. Skilled in designing and building intelligent, scalable solutions using LLMs, computer vision, NLP, and data-driven systems.</p>
+                <p class="reveal">Passionate about transforming complex problems into practical AI products with clean, efficient, and user-focused solutions.</p>
+
+                <ul class="facts reveal">
+                    <li><i class='bx bxs-graduation'></i><div><b>B.Tech, AI &amp; ML</b><span>Sri Indu College of Engineering and Technology</span></div></li>
+                    <li><i class='bx bx-envelope'></i><div><b>Email</b><span><a href="mailto:karthikeya04.11.05@gmail.com">karthikeya04.11.05@gmail.com</a></span></div></li>
+                    <li><i class='bx bx-phone'></i><div><b>Phone</b><span><a href="tel:+918977937330">+91 8977937330</a></span></div></li>
+                </ul>
+
+                <div class="stats reveal">
+                    <div><b data-count="2">0</b><span>Major projects</span></div>
+                    <div><b data-count="2">0</b><span>Mini projects</span></div>
+                    <div><b data-count="6">0</b><span>Skill areas</span></div>
+                    <div><b data-count="2027">0</b><span>B.Tech graduation</span></div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section paper" id="skills">
+        <div class="wrap">
+            <p class="eyebrow dark center reveal">02 &middot; What I work with</p>
+            <h2 class="title center reveal">Technical <em>skills</em></h2>
+
+            <div class="skill-grid">
+                <article class="skill-card reveal"><div class="skill-head"><i class='bx bx-code-alt'></i><h3>Languages</h3></div><div class="chips"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Bash</span></div></article>
+                <article class="skill-card reveal"><div class="skill-head"><i class='bx bx-brain'></i><h3>ML &amp; LLMs</h3></div><div class="chips"><span>LLMs</span><span>Prompt Engineering</span><span>RAG</span><span>Agentic AI</span><span>AI Agents</span><span>Hugging Face</span><span>OpenAI API</span></div></article>
+                <article class="skill-card reveal"><div class="skill-head"><i class='bx bx-server'></i><h3>Systems &amp; APIs</h3></div><div class="chips"><span>FastAPI</span><span>Docker</span><span>REST APIs</span><span>Linux</span><span>Git/GitHub</span><span>CI/CD</span></div></article>
+                <article class="skill-card reveal"><div class="skill-head"><i class='bx bx-data'></i><h3>Data &amp; Cloud</h3></div><div class="chips"><span>Pandas</span><span>NumPy</span><span>PostgreSQL</span><span>SQLite</span><span>Embeddings</span><span>Semantic Search</span><span>Hybrid Search</span></div></article>
+                <article class="skill-card reveal"><div class="skill-head"><i class='bx bx-cloud'></i><h3>Infrastructure &amp; Deployment</h3></div><div class="chips"><span>Docker</span><span>Git/GitHub</span><span>Linux</span><span>CI/CD</span><span>AWS/GCP</span><span>Redis</span><span>Kubernetes</span><span>Cloud Deployment</span></div></article>
+                <article class="skill-card reveal"><div class="skill-head"><i class='bx bx-layout'></i><h3>AI Application Development</h3></div><div class="chips"><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Streamlit</span><span>Gradio</span><span>React.js</span><span>Next.js</span><span>Pydantic</span><span>WebSockets</span></div></article>
             </div>
         </div>
     </section>
 
-    <section class="section alt" id="skills">
-        <h2 class="heading reveal">My <span>Skills</span></h2>
-        <div class="skills-grid">
-            <div class="card tilt reveal"><h3><i class='bx bx-code-alt'></i> Languages</h3><div class="chips"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Bash</span></div></div>
-            <div class="card tilt reveal"><h3><i class='bx bx-brain'></i> ML &amp; LLMs</h3><div class="chips"><span>LLMs</span><span>Prompt Engineering</span><span>RAG</span><span>Agentic AI</span><span>AI Agents</span><span>Hugging Face</span><span>OpenAI API</span></div></div>
-            <div class="card tilt reveal"><h3><i class='bx bx-server'></i> Systems &amp; APIs</h3><div class="chips"><span>FastAPI</span><span>Docker</span><span>REST APIs</span><span>Linux</span><span>Git/GitHub</span><span>CI/CD</span></div></div>
-            <div class="card tilt reveal"><h3><i class='bx bx-data'></i> Data &amp; Cloud</h3><div class="chips"><span>Pandas</span><span>NumPy</span><span>PostgreSQL</span><span>SQLite</span><span>Embeddings</span><span>Semantic Search</span><span>Hybrid Search</span></div></div>
-            <div class="card tilt reveal"><h3><i class='bx bx-cloud'></i> Infrastructure &amp; Deployment</h3><div class="chips"><span>Docker</span><span>Git/GitHub</span><span>Linux</span><span>CI/CD</span><span>AWS/GCP</span><span>Redis</span><span>Kubernetes</span><span>Cloud Deployment</span></div></div>
-            <div class="card tilt reveal"><h3><i class='bx bx-layout'></i> AI Application Development</h3><div class="chips"><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Streamlit</span><span>Gradio</span><span>React.js</span><span>Next.js</span><span>Pydantic</span><span>WebSockets</span></div></div>
-        </div>
-    </section>
+    <!-- ============ JOURNEY (education + projects timeline) ============ -->
+    <section class="section dark" id="journey">
+        <div class="wrap">
+            <p class="eyebrow center reveal">03 &middot; Education &amp; projects</p>
+            <h2 class="title center reveal">My <em>journey</em></h2>
 
-    <section class="section" id="portfolio">
-        <h2 class="heading reveal">Latest <span>Projects</span></h2>
-        <div class="projects-grid">
-            <article class="card project tilt reveal">
-                <span class="date">Dec 2026</span>
-                <h3>Production RAG System</h3>
-                <h4>Hybrid Search &amp; LLM Evaluation Platform</h4>
-                <p class="stack">Python, FastAPI, LangChain, PostgreSQL, pgvector, BM25, Hugging Face, RAGAS, Docker, OpenTelemetry</p>
-                <ul>
-                    <li>Built an end-to-end RAG application for intelligent document retrieval and context-grounded question answering.</li>
-                    <li>Engineered hybrid search combining dense vector retrieval and BM25 with Reciprocal Rank Fusion (RRF) and cross-encoder.</li>
-                    <li>Developed document ingestion, semantic chunking, embedding generation, and context assembly pipelines.</li>
-                    <li>Implemented retrieval and answer evaluation using Recall@K, MRR, NDCG@K, and faithfulness metrics.</li>
-                    <li>Integrated OpenTelemetry for monitoring retrieval latency, token consumption, and LLM execution traces.</li>
-                    <li>Implemented source-grounded responses and abstention handling to reduce hallucinations on unanswerable queries.</li>
-                </ul>
-            </article>
-            <article class="card project tilt reveal">
-                <span class="date">Jan 2027</span>
-                <h3>Durable Agentic Workflow</h3>
-                <h4>Human-in-the-Loop AI Automation System</h4>
-                <p class="stack">Python, FastAPI, LangGraph, PostgreSQL, Redis, Docker, GitHub API, OpenTelemetry</p>
-                <ul>
-                    <li>Built an agentic AI system that autonomously analyzes tasks, generates code patches, executes tests, and proposes pull requests.</li>
-                    <li>Implemented durable workflow execution with LangGraph checkpointing, state persistence, and crash recovery.</li>
-                    <li>Integrated human-in-the-loop approval gates requiring reviewer authorization before executing critical actions.</li>
-                    <li>Developed controlled tool execution with capped retries, idempotency checks, and least-privilege permissions.</li>
-                    <li>Implemented automated testing, failure recovery, and OpenTelemetry tracing to monitor agent execution and reliability.</li>
-                </ul>
-            </article>
-        </div>
-        <h3 class="sub-heading reveal">Mini <span>Projects</span></h3>
-        <div class="projects-grid mini-grid">
-            <article class="card project tilt reveal">
-                <span class="date">Mini Project</span>
-                <h3>Blood Bank Agentic System</h3>
-                <h4>AI Agent-Based Blood Donation Management</h4>
-                <p class="stack">Python, Agentic AI, AI Agents, FastAPI</p>
-                <ul>
-                    <li>Agentic AI system that helps manage blood bank requests and donor information.</li>
-                    <li>Agents coordinate to match patient requests with available donors and blood stock.</li>
-                </ul>
-            </article>
-            <article class="card project tilt reveal">
-                <span class="date">Mini Project</span>
-                <h3>Career Guidance</h3>
-                <h4>AI-Powered Career Recommendation Application</h4>
-                <p class="stack">Python, LLMs, Prompt Engineering, NLP</p>
-                <ul>
-                    <li>Suggests suitable career paths based on a user's skills, interests and education.</li>
-                    <li>Uses LLM-driven guidance to give clear, personalised next steps.</li>
-                </ul>
-            </article>
-        </div>
-    </section>
-
-    <section class="section alt" id="contact">
-        <div class="contact-wrap">
-            <div class="contact-info">
-                <h2>Get in <span>Touch</span></h2>
-                <h4>I'd like to hear from you!</h4>
-                <p>If you have any inquiries or just want to say hi, please use the contact form!</p>
-                <div class="contact-links">
-                    <a href="mailto:karthikeya04.11.05@gmail.com"><i class='bx bx-envelope'></i> karthikeya04.11.05@gmail.com</a>
-                    <a href="tel:+918977937330"><i class='bx bx-phone'></i> +91 8977937330</a>
-                    <span><i class='bx bx-map'></i> Hyderabad, India</span>
-                    <div class="home-sci contact-sci">
-                        <a href="https://github.com/karthikeya0407" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                        <a href="https://linkedin.com/in/kousika-karthikeya/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                        <a href="mailto:karthikeya04.11.05@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+            <ol class="timeline">
+                <li class="tl reveal">
+                    <span class="tl-dot"></span>
+                    <div class="tl-card">
+                        <time>Aug 2023 – May 2027</time>
+                        <h3>B.Tech, Artificial Intelligence &amp; Machine Learning</h3>
+                        <p class="tl-sub">Sri Indu College of Engineering and Technology, Hyderabad, India</p>
                     </div>
+                </li>
+                <li class="tl reveal">
+                    <span class="tl-dot"></span>
+                    <div class="tl-card">
+                        <time>Dec 2026</time>
+                        <h3>Production RAG System</h3>
+                        <p class="tl-sub">Hybrid Search &amp; LLM Evaluation Platform</p>
+                        <p>End-to-end RAG application with hybrid dense + BM25 retrieval, evaluation metrics and OpenTelemetry tracing.</p>
+                        <a href="#portfolio" class="tl-link">See project <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </li>
+                <li class="tl reveal">
+                    <span class="tl-dot"></span>
+                    <div class="tl-card">
+                        <time>Jan 2027</time>
+                        <h3>Durable Agentic Workflow</h3>
+                        <p class="tl-sub">Human-in-the-Loop AI Automation System</p>
+                        <p>Agentic system with LangGraph checkpointing, crash recovery and human approval gates before critical actions.</p>
+                        <a href="#portfolio" class="tl-link">See project <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="section light" id="portfolio">
+        <div class="wrap">
+            <p class="eyebrow dark center reveal">04 &middot; Selected work</p>
+            <h2 class="title center reveal">Featured <em>projects</em></h2>
+
+            <div class="project-grid">
+                <article class="project reveal">
+                    <span class="project-no">01</span>
+                    <time>Dec 2026</time>
+                    <h3>Production RAG System</h3>
+                    <p class="project-sub">Hybrid Search &amp; LLM Evaluation Platform</p>
+                    <div class="chips small"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>PostgreSQL</span><span>pgvector</span><span>BM25</span><span>Hugging Face</span><span>RAGAS</span><span>Docker</span><span>OpenTelemetry</span></div>
+                    <ul>
+                        <li>Built an end-to-end RAG application for intelligent document retrieval and context-grounded question answering.</li>
+                        <li>Engineered hybrid search combining dense vector retrieval and BM25 with Reciprocal Rank Fusion (RRF) and cross-encoder.</li>
+                        <li>Developed document ingestion, semantic chunking, embedding generation, and context assembly pipelines.</li>
+                        <li>Implemented retrieval and answer evaluation using Recall@K, MRR, NDCG@K, and faithfulness metrics.</li>
+                        <li>Integrated OpenTelemetry for monitoring retrieval latency, token consumption, and LLM execution traces.</li>
+                        <li>Implemented source-grounded responses and abstention handling to reduce hallucinations on unanswerable queries.</li>
+                    </ul>
+                </article>
+
+                <article class="project reveal">
+                    <span class="project-no">02</span>
+                    <time>Jan 2027</time>
+                    <h3>Durable Agentic Workflow</h3>
+                    <p class="project-sub">Human-in-the-Loop AI Automation System</p>
+                    <div class="chips small"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>GitHub API</span><span>OpenTelemetry</span></div>
+                    <ul>
+                        <li>Built an agentic AI system that autonomously analyzes tasks, generates code patches, executes tests, and proposes pull requests.</li>
+                        <li>Implemented durable workflow execution with LangGraph checkpointing, state persistence, and crash recovery.</li>
+                        <li>Integrated human-in-the-loop approval gates requiring reviewer authorization before executing critical actions.</li>
+                        <li>Developed controlled tool execution with capped retries, idempotency checks, and least-privilege permissions.</li>
+                        <li>Implemented automated testing, failure recovery, and OpenTelemetry tracing to monitor agent execution and reliability.</li>
+                    </ul>
+                </article>
+            </div>
+
+            <h3 class="sub-title reveal">Mini projects</h3>
+            <div class="mini-grid">
+                <article class="mini reveal">
+                    <i class='bx bx-donate-heart'></i>
+                    <h4>Blood Bank Agentic System</h4>
+                    <p>AI agent-based blood donation management: agents coordinate blood requests, donor information and available stock.</p>
+                    <div class="chips small"><span>Python</span><span>Agentic AI</span><span>AI Agents</span><span>FastAPI</span></div>
+                </article>
+                <article class="mini reveal">
+                    <i class='bx bx-compass'></i>
+                    <h4>Career Guidance</h4>
+                    <p>AI-powered career recommendation application that suggests career paths from a user's skills, interests and education.</p>
+                    <div class="chips small"><span>Python</span><span>LLMs</span><span>Prompt Engineering</span><span>NLP</span></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band">
+        <div class="wrap cta-inner">
+            <h2 class="reveal">Have an AI idea? Let's build something <em>intelligent</em>.</h2>
+            <a href="#contact" class="btn btn-white reveal">Start a conversation <i class='bx bx-right-arrow-alt'></i></a>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section dark" id="contact">
+        <div class="wrap contact-grid">
+            <div class="contact-info">
+                <p class="eyebrow reveal">05 &middot; Contact</p>
+                <h2 class="title reveal">Let's <em>talk</em>.</h2>
+                <p class="reveal">Have an inquiry, an opportunity or just want to say hi? Send a message and I'll get back to you.</p>
+                <ul class="contact-list reveal">
+                    <li><i class='bx bx-envelope'></i><a href="mailto:karthikeya04.11.05@gmail.com">karthikeya04.11.05@gmail.com</a></li>
+                    <li><i class='bx bx-phone'></i><a href="tel:+918977937330">+91 8977937330</a></li>
+                    <li><i class='bx bx-map'></i><span>Hyderabad, India</span></li>
+                </ul>
+                <div class="round-socials reveal">
+                    <a href="https://github.com/karthikeya0407" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/in/kousika-karthikeya/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="mailto:karthikeya04.11.05@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
                 </div>
             </div>
-            <form class="contact-form" id="contact-form" novalidate>
+
+            <form class="contact-form reveal" id="contact-form" novalidate>
                 <div class="row">
-                    <label>First Name *<input type="text" name="first" id="first" autocomplete="given-name" required></label>
-                    <label>Last Name<input type="text" name="last" id="last" autocomplete="family-name"></label>
+                    <label>First name *<input type="text" id="first" autocomplete="given-name" required></label>
+                    <label>Last name<input type="text" id="last" autocomplete="family-name"></label>
                 </div>
-                <label>Email *<input type="email" name="email" id="email" autocomplete="email" required></label>
-                <label>Message *<textarea name="message" id="message" rows="5" required></textarea></label>
+                <label>Email *<input type="email" id="email" autocomplete="email" required></label>
+                <label>Message *<textarea id="message" rows="5" required></textarea></label>
                 <input type="text" id="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-                <button type="submit" class="btn-box" id="send-btn">Send</button>
+                <button type="submit" class="btn btn-mint" id="send-btn">Send message <i class='bx bx-send'></i></button>
                 <p class="form-note" id="form-note" role="status"></p>
             </form>
         </div>
     </section>
 
-    <footer class="footer">&copy; 2026 K. Karthikeya Sharma. All rights reserved. <span id="visit-wrap">&middot; Visitors: <b id="visits">...</b></span></footer>
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <p>&copy; 2026 K. Karthikeya Sharma. All rights reserved.</p>
+        <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+    </footer>
+
     <script src="main.js"></script>
 </body>
 </html>
